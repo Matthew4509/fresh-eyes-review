@@ -51,6 +51,24 @@ Open `PROMPT.md`, copy everything below the line, and paste it into a chat that 
 
 `PROMPT.md` is `SKILL.md` without its header. If you change one, change the other.
 
+## Which skill do I need?
+
+Not sure? Paste this README's link into Claude and ask: *"Which of these fits my project, and in what order?"*
+
+| You want to... | Use | What you get |
+|---|---|---|
+| Understand where the app has got tangled, and plan a clean-up | **fresh-eyes-review** (this one) | Design review, "if starting today", phased action plan. Reads only. |
+| Find the bugs, security holes and data-loss faults before a release | [**deep-audit**](https://github.com/Matthew4509/deep-audit-skill) | Cold, test-first audit with a failing test for every fault. Light (reads and runs your tests) or heavy (starts the app and tries to break it). |
+
+**A good order:**
+
+1. **Shipping soon?** Run **deep-audit** light first and fix the release blockers.
+2. **fresh-eyes-review** to see the shape of the app and get a phase plan.
+3. Work through the phases, one per thread.
+4. **deep-audit** heavy afterwards, to prove the restructure broke nothing and to catch what is left.
+
+Also from the same author, just for fun: [roast-back](https://github.com/Matthew4509/roast-back) (Claude roasts you back) and [claude-code-beep](https://github.com/Matthew4509/claude-code-beep) (a sound when Claude finishes or needs you).
+
 ## Recommended model
 
 Use the strongest model you can afford, with high effort or thinking. The review is a one-off judgement job, and its plan steers many sessions of work after it.

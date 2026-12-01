@@ -64,3 +64,5 @@ To pick this up in a new thread, paste this:
 ```
 
 In the reply itself, before that line, give only: the main finding in one sentence, the **Do today** items, the phase names, and the expected outcomes in one line each. The detail lives in the report.
+
+In the reply, link the report as a markdown link to its path relative to the project folder, so it opens with a click, and give its full absolute path on its own line in a code block, ready to paste into a file explorer.
