@@ -28,7 +28,7 @@ It is not a bug hunt or a security audit. Use a dedicated tool for those.
 6. **Map and not reviewed** - how the app is laid out, what was sampled, what was skipped or skimmed
 7. **Action plan** - up to 3 things to do today, the rest in 2-5 phases, or fewer (goal, items, "done when", size), the expected outcome of each (faster, more stable, safer, cheaper, easier to extend) with a sign to check, what not to do, and the overall scope
 
-It is saved as `REVIEW-<date>-FRESH-EYES.md` at the top of your project, or somewhere else if that folder looks web-served. The report and the reply both end with a one-line paste for picking the work up in a new thread. On a re-run it reads the last report and marks what is now done.
+It is saved as `REVIEW-<date>-FRESH-EYES.md` at the top of your project, or somewhere else if that folder is itself web-served (for example PHP served straight from it). The report and the reply both end with a one-line paste for picking the work up in a new thread. On a re-run it reads the last report and marks what is now done.
 
 ## Install
 
